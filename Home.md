@@ -24,6 +24,11 @@ The name of the image is determined by the date and time the user uploaded it, t
 <img src="https://user-images.githubusercontent.com/86108478/212856301-9b1786c9-06db-4115-b096-674d1488dbf9.png" width="400" height="200">
 
 
+# Servers
+## [FireBase Server](https://firebase.google.com)<br>
+Google's Fairbase service gives us, in addition to database management, also options for real-time communication, and through the commands that Google gives, we manage the connection with the database located in Google's cloud in real time.<br> 
+## [Python Local Server](https://github.com/Segev955/FamilEat/tree/main/FirebaseServer)<br>
+There is an option to create users and log in using a local server, running a Python file that connects to "Authentication" in Firebase and have abilities for register and log in.<br> 
 # Application screens: 
 ## General screens:
 ### Login screen- The start activity:
