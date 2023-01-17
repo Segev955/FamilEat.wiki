@@ -64,11 +64,11 @@ On this screen, a host can enter a new meal into the system by entering the deta
 <br><img src="https://user-images.githubusercontent.com/86108478/212751229-b2f8a125-d251-4def-9178-58cbe26833e5.jpg" width="200"/>
 
 ### Dinner filter
-In this example, the use of filters is shown, in the kosher filter we chose "Kosher Dairy" and in "Starting From" we selected a date and after clicking "SEARCH" only dairy meals dated 1/28/23 and later will appear.<br>
+In this example, the use of filters is shown, in the kosher filter we chose "Kosher Dairy" and in "Starting From" we selected a date, and after clicking "SEARCH" only dairy meals dated 1/28/23 and later will appear.<br>
 <br><img src="https://user-images.githubusercontent.com/86108478/212752942-4b344057-3a02-4c49-920d-6f90914ab65f.jpg" alt="drawing" width="200"/>
 
 ### Dinner options
-By clicking on a meal, the details of the meal open up and options for chat, editing and deleting appear.<br>
+By clicking on a meal, the details of the meal open up, and options for chat, editing, and deleting appear.<br>
 Clicking on delete meal will delete the meal and all its data.<br>
 <br><img src="https://user-images.githubusercontent.com/86108478/212750949-508e0e18-c5b0-4a88-ba42-09a8d325ba22.jpg" alt="drawing" width="200"/>
 
