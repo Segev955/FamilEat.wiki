@@ -112,17 +112,4 @@ You can write messages that will appear to all participants in the meal, it also
 Guests has no option to clear the chat.<br>
 <br><img src="https://user-images.githubusercontent.com/86108478/212761065-263d6e0d-d929-4399-a3fb-692489cfe266.jpg" alt="drawing" width="200"/>
 
-### SOLID
-The SOLID method is used in this.
-Single responsibility: in Characters we have the classes: character, pokemon and agent.
-each of them is resposible for the things that relevant just for it.
-same thing for the algorithms we used from previous assigments which also they have single resposibility.
-Open close: the classes implemented only the relevant things for each class, therefore we can extend the classes but there is no reason to change and modifcate them.
-Liskov substitution principle: All the classes and the objects are easy to use and to understand even without seeing the class.
-interface segregation principle: each class does the minimal as possible just what it needs, every class implements general methods for itself.
-dependency inversion principle: everything is simple as possible.
 
-### MVC
-There is a special class to manage the GUI, for example ImageManger file contain the class where all the pictures of the characthers are loaded from.
-another class GraphAlgo is the class that manage the algorithms that we implemented in the previous assigment. 
-Everything is seperated and every class has the most that it needs to work. I swear i never saw code that orginaized and beautyful like this.
