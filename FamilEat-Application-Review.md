@@ -82,7 +82,7 @@ Clicking on delete meal will delete the meal and all its data.<br>
 By clicking on "CHAT", a group chat screen opens for all participants of the meal.<br>
 You can write messages that will appear to all participants in the meal, it also shows the date and time the message was sent, who sent the message, and if he is the Host of the meal or a Guest.<br>
 Only the host has the option to clear the chat.<br>
-<br><img src="https://user-images.githubusercontent.com/86108478/212755837-48d5af62-d66f-41dd-8de8-60743e815a91.jpg" alt="drawing" width="200"/>
+<br><img src="https://user-images.githubusercontent.com/86108478/212958461-751c67b7-58bb-4e71-9421-54c07abc5c26.jpg" alt="drawing" width="200"/>
 
 ### Requests
 When the Host receives a request to join a meal, the bell above will be marked in green, and above it will appear the number of requests the Host has.<br>
@@ -111,6 +111,7 @@ In this mode, in each meal, there is the option to enter the group chat, and by 
 By clicking on "CHAT", a group chat screen opens for all participants of the meal.<br>
 You can write messages that will appear to all participants in the meal, it also shows the date and time the message was sent, who sent the message, and if he is the Host of the meal or a Guest.<br>
 Guests have no option to clear the chat.<br>
-<br><img src="https://user-images.githubusercontent.com/86108478/212761065-263d6e0d-d929-4399-a3fb-692489cfe266.jpg" alt="drawing" width="200"/>
+<br><img src="https://user-images.githubusercontent.com/86108478/212958709-730f5e52-a32b-432b-9fc5-157fc187fc59.jpg" alt="drawing" width="200"/>
+
 
 
