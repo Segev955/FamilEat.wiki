@@ -7,7 +7,7 @@ host, hosted, developer. (Personal permission for each user for a personal profi
 ### A short description of the proposed system (significant processes)
 A system that will communicate between people.<br>
 Individuals for families who want to host.<br>
-Every holiday and sometimes on Saturdays we hear about lonely soldiers, people who have lost contact with family
+Every holiday and sometimes on Saturdays we hear about lonely soldiers, people who have lost contact with family,
 Or just people who are lonely for some reason.<br>
 That's why we intend to create software that, according to a database, will cross-reference guest seekers with people
 The lonely so that no one is left alone!<br>
@@ -16,7 +16,7 @@ The lonely so that no one is left alone!<br>
 • Connecting to the system as a host/guest.<br>
 • Uploading a new meal to the host.<br>
 • Showing the meals available to the guest.<br>
-• Requests to join the meal, confirmation of guests and communication between hosts and guests.<br>
+• Requests to join the meal, confirmation of guests, and communication between hosts and guests.<br>
 ### Possible problems:
 * Security and user authentication.<br>
 * Synchronize multiple requests to the database.<br>
@@ -25,8 +25,7 @@ The lonely so that no one is left alone!<br>
 
 # [Document of Requirements](https://github.com/Segev955/FamilEat/files/10433695/FamilEat.pdf)
 
-The rest of the data is managed in a real-time database, each user, dinner and request receives a unique identifier for them.
-User information is saved under the "Users" category, meals are saved under the "Dinners" category and joining requests are saved under the "Requests" category.
+The rest of the data is managed in a real-time database, each user, dinner, and request receives a unique identifier for them. User information is saved under the "Users" category, meals are saved under the "Dinners" category, and joining requests are saved under the "Requests" category.
 <img src="https://user-images.githubusercontent.com/86108478/212865802-18176433-eaa1-4ef9-8120-8a6555791487.png" width="800" height="250"><br>
 <img src="https://user-images.githubusercontent.com/86108478/212866184-757b188d-9442-4f5c-be95-49432ba31691.png" width="800" height="400"><br>
 <img src="https://user-images.githubusercontent.com/86108478/212866732-3c892988-4331-4eb4-a116-bbfc433cc04c.png" width="800" height="350"><br>
