@@ -33,4 +33,6 @@ User information is saved under the "Users" category, meals are saved under the 
 <img src="https://user-images.githubusercontent.com/86108478/212867091-0088fd6b-1ce3-4a74-90b9-e92e5fa31f8e.png" width="800" height="350"><br>
 <img src="https://user-images.githubusercontent.com/86108478/212867301-c95bdfb1-5c3f-4761-be1a-05c36cdd71fa.png" width="800" height="150"><br>
 
+# [Analysis Document](https://github.com/Segev955/FamilEat/files/10433796/default.pdf)
+
 
